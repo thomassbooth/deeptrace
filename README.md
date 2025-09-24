@@ -1,0 +1,2 @@
+# deeptrace
+Agentic code debugger
